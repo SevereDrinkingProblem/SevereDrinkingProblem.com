@@ -25,7 +25,7 @@
   top: 0;
   bottom: 0;
   z-index: -1;
-  filter: blur(5px);
+  filter: blur(8px) brightness(50%);
 }
 
 html {
@@ -48,6 +48,7 @@ overflow: hidden;
   left: 10%;
   width: 100%;
   line-height: 100%;
+  color: white;
   }
 
 .links {
@@ -55,17 +56,18 @@ overflow: hidden;
   top: 20%;
   left: 10%;
   width: 100%;
+  color: white;
   }
 
 
 a:link {
-  color: #202020;
+   color: white;
   background-color: #f0ead6;
   background-color: transparent;
   text-decoration: none;
 }
 a:visited {
-  color: #202020;
+   color: white;
   background-color: #f0ead6;
   background-color: transparent;
   text-decoration: none;
