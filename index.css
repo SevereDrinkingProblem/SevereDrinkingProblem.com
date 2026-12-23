@@ -1,0 +1,78 @@
+.btncontainer
+{
+	width: 50vw; 
+	display: flex; 
+	flex-wrap: wrap; 
+}
+
+@font-face {
+  font-family: regular;
+  src: url(fonts/CenturyGothicRegular.ttf);
+}
+
+@font-face {
+  font-family: bold;
+  src: url(fonts/CenturyGothicBold.ttf);
+}
+
+#background-video {
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  z-index: -1;
+  filter: blur(5px);
+}
+
+html {
+margin: 0px;
+height: 100%;
+width: 100%;
+}
+
+body {
+margin: 0px;
+min-height: 100%;
+width: 100%;
+overflow: hidden;
+}
+
+
+.text {
+  position: absolute;
+  top: 5%;
+  left: 10%;
+  width: 100%;
+  line-height: 100%;
+  }
+
+.links {
+  position: absolute;
+  top: 20%;
+  left: 10%;
+  width: 100%;
+  }
+
+
+a:link {
+  color: #202020;
+  background-color: #f0ead6;
+  background-color: transparent;
+  text-decoration: none;
+}
+a:visited {
+  color: #202020;
+  background-color: #f0ead6;
+  background-color: transparent;
+  text-decoration: none;
+}
+a:hover {
+  color: #d6c382;
+  background-color: #f0ead6;
+  background-color: transparent;
+}
+
