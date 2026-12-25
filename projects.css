@@ -2,6 +2,8 @@
 body {
   margin: 0;
   background: #e8e8e8;
+  overflow: hidden; 
+  min-height: 100vh;
 }
 
 .site-header {
@@ -47,6 +49,7 @@ body {
   --line: #ccc;
   --box: #999;
   --link: #0b4a8a;
+}
 
 body { margin: 0; background: var(--page); color: var(--text); }
 .projects, .site-header { background: var(--panel); }
@@ -114,11 +117,6 @@ body { margin: 0; background: var(--page); color: var(--text); }
 .btn { color: var(--link); text-decoration: none; white-space: nowrap; }
 .btn:hover { text-decoration: underline; }
 
-/* hover animation */
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .projects li:hover .anim { display: block; }
-}
-
 /* filtering */
 .projects:has(#f-engines:checked) li:not(.engines),
 .projects:has(#f-games:checked)   li:not(.games),
@@ -126,7 +124,7 @@ body { margin: 0; background: var(--page); color: var(--text); }
 .projects:has(#f-tools:checked)   li:not(.tools) { display: none; }
 
 a:link {
-  color: #1100ff;
+  color: #c300ff;
   background-color: #f0ead6;
   background-color: transparent;
   text-decoration: none;
