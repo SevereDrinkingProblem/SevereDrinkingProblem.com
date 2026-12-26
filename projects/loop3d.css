@@ -48,7 +48,7 @@ body {
   margin: 0;
   color: var(--text);
   background:
-    linear-gradient(rgb(0 0 0 / 75%), rgb(0 0 0 / 55%)),
+    linear-gradient(rgb(0 0 0 / 80%), rgb(0 0 0 / 40%)),
     var(--page) url("../assets/loop3d-page/background.png");
   background-size: 512px;
   background-attachment: fixed;

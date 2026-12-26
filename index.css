@@ -15,23 +15,22 @@
   src: url(fonts/CenturyGothicBold.ttf);
 }
 
-#background-video {
-  width: 100vw;
-  height: 100vh;
-  object-fit: cover;
-  position: fixed;
-  left: 0;
-  right: 0;
-  top: 0;
-  bottom: 0;
-  z-index: -1;
-  filter: blur(8px) brightness(50%);
+html {
+  margin: 0;
+  height: 100%;
+  background: #111;
 }
 
-html {
-margin: 0px;
-height: 100%;
-width: 100%;
+
+#background-video {
+  position: fixed;
+  top: -32px;
+  left: -32px;
+  width: calc(100% + 64px);
+  height: calc(100% + 64px);
+  object-fit: cover;
+  z-index: -1;
+  filter: blur(8px) brightness(50%);
 }
 
 body {
@@ -40,7 +39,6 @@ min-height: 100%;
 width: 100%;
 overflow: hidden;
 }
-
 
 .text {
   position: absolute;
